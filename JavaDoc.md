@@ -1,1 +1,0 @@
-# [JavaDoc](Spis-Treści)
