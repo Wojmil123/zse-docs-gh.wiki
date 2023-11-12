@@ -23,3 +23,4 @@ Link: [https://docs.python.org/3/library/pydoc.html](https://docs.python.org/3/l
 
 ## Wynik
 ![Screenshot from 2023-11-12 22-16-47](https://github.com/Wojmil123/zse-docs-gh/assets/98950712/027be349-602c-4984-852d-343a9083dc1b)
+![Screenshot from 2023-11-12 22-17-32](https://github.com/Wojmil123/zse-docs-gh/assets/98950712/a441df02-b83b-4680-9098-501a392338b7)
