@@ -1,4 +1,4 @@
-# JavaDoc (JavaDoc.md)
+# [JavaDoc](JavaDoc.md)
 # PyDoc
 # Sphinx
 # phpDocumentator
