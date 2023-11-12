@@ -6,6 +6,8 @@ Link: [https://docs.python.org/3/library/pydoc.html](https://docs.python.org/3/l
 `pip install pydoc`
 
 `python3 -m pip install pydoc`
+
+`sudo apt install python-dev-is-python3`
 ## Użycie
   Gdy moduł PyDoc jest zarejestrowany jako aplikacja w systemie operacyjnym:
 
