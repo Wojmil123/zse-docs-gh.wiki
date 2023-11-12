@@ -1,4 +1,0 @@
-* JavaDoc
-* PyDoc
-* Sphinx
-* phpDocumentator
